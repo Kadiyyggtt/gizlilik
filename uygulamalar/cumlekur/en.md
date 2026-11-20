@@ -6,7 +6,7 @@
 
 # CümleKur — Privacy Policy
 
-**Last updated:** 12 November 2026
+**Last updated:** 20 November 2026
 
 CümleKur is an English-learning app made for Turkish speakers. This
 document states plainly what the app touches and what it does not.
@@ -14,11 +14,6 @@ document states plainly what the app touches and what it does not.
 **Short answer:** There is no account, we never ask who you are, and
 we do not track you. All of your learning progress stays **on
 your own device**. The app does not send data to the internet on its own.
-The one thing to know about is the optional "Say it out loud" feature
-(shown in Turkish as "Sesli söyle"): if the app cannot confirm that your
-voice will stay on the phone, it asks you first, and the phone's system
-service processes the audio **only if you agree** (see the "Microphone"
-section below).
 
 ---
 
@@ -31,9 +26,7 @@ The app does not request, collect or transmit:
   in your phone's own backup, see below)
 - Location
 - Contacts, calendar, photos or files
-- Camera. The microphone is used only **when you tap the "Say" button**
-  (shown in Turkish as "Söyle"); audio is **not recorded, stored, or sent
-  to us** (separate section below)
+- Camera
 - Advertising identifier (the app has no permission to read it)
 - Usage analytics, or crash reports **sent to us**
   (the technical log described below never reaches us)
@@ -75,8 +68,7 @@ The following is kept **only on your own device**:
   speak from real data — **only the type of mistake is stored, never the
   sentence you wrote**
 - Word sets completed and your reading/listening progress
-- Your theme and level preferences, your reminder time and your answer
-  about cloud speech recognition
+- Your theme and level preferences and your reminder time
 
 This data is stored **only on your device**; the app does not send it
 anywhere. So that you do not lose your progress when you change phones,
@@ -100,47 +92,6 @@ entirely offline.
 
 ---
 
-## Microphone and speech recognition (optional)
-
-In Sentence Builder you can say a sentence you built out loud and have it
-checked. This feature is **entirely optional**; if you never use it, the
-microphone permission is never requested.
-
-- The microphone opens **only when you tap the "Say" button on the "Say it
-  out loud" card**, and it closes when you finish speaking.
-- Audio is **not recorded or stored.** The app never writes the audio to a
-  file; it only compares the **text** produced by your phone's speech
-  recognition with the target sentence, then discards that text.
-- Recognition is done by **your phone's own system**. If your phone runs
-  Android 13 or later and supports on-device (offline) recognition, the
-  app uses it and audio does not leave the phone.
-- In every other case the app **asks you first.** These cases are: Android
-  versions older than 13 (on these versions the speech engine does not
-  guarantee offline processing), phones without on-device recognition,
-  phones where the English recognition pack is not installed, and iPhone
-  (the app cannot confirm that English speech will be recognized on the
-  device on iPhone). The app's interface is Turkish; these are English
-  translations of the dialogs.
-  - On Android: "It can't be confirmed that your phone will recognize your
-    speech on the device. For this feature, what you say may be sent to
-    Google's service; the app doesn't store it. Continue?"
-  - On iPhone: "On iPhone, it can't be guaranteed that your speech will be
-    recognized on the device. For this feature, what you say may be sent to
-    Apple's service; the app doesn't store it. Continue?"
-  - **If you choose "Continue"**, the audio is processed by your phone's
-    system service (on Android usually Google's speech service, on iOS
-    Apple's) **under its own privacy policy**. That processing does not
-    reach us; we never see or receive the audio.
-  - **If you choose "No"**, audio does not leave the phone and the feature
-    stays off.
-  - Your answer is saved and you are not asked again. You can change it at
-    any time with the **"Allow cloud speech recognition"** switch on the
-    Settings screen (shown in Turkish as "Bulut ses tanımaya izin ver").
-- You can withdraw the permission at any time in your phone's Settings; the
-  rest of the app works exactly the same.
-
----
-
 ## Internet connection
 
 We do not run a server of our own. The games, lessons and all progress
@@ -151,9 +102,6 @@ cases:
 - If **you tap** the privacy-policy link in Settings or a site listed on
   the Sources screen, your phone's browser opens. Visiting that site is
   governed by the browser and by that site's own rules.
-- In the "Say it out loud" feature, when the app cannot confirm that your
-  voice will stay on the phone and **you have agreed**, the system's speech recognition
-  service (section above).
 - English text that has no recorded audio is read aloud by your phone's
   own text-to-speech engine. The app does not pick a network-based voice;
   it uses the engine's default English voice. If that voice has not been

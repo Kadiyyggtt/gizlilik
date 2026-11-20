@@ -1,6 +1,6 @@
 # Ermenice — Gizlilik Politikası
 
-Son güncelleme: 12 Kasım 2026
+Son güncelleme: 20 Kasım 2026
 
 **Ermenice ücretsizdir ve hesap açtırmaz. Uygulama internete bağlanmaz. Hiçbir veri toplanmaz; öğrenme verilerin cihazında saklanır ve geliştiriciye ya da başka birine gönderilmez.**
 
@@ -21,9 +21,6 @@ Uygulama internete bağlanmaz. Dersler, sesler ve öteki bütün içerik uygulam
 
 ## Bildirimler
 Günlük hatırlatmayı açarsan cihaz, seçtiğin saatte yerel bir bildirim gösterir. Bu bildirim internetten gelmez ve bir sunucuya bağlı değildir. Ayarlar ekranından istediğin zaman kapatabilirsin.
-
-## Mikrofon
-Derslerde yeni bir harf, kelime ya da cümle tanıtılırken çıkan mikrofon düğmesine basarsan kendi sesini kaydedip uygulamanın sesiyle karşılaştırabilirsin. Mikrofon izni yalnızca bu düğme için istenir. Kayıt yalnızca karşılaştırma için telefonunda geçici olarak tutulur; yeni bir kayıt yaptığında, başka bir öğeye geçtiğinde ya da o ekrandan çıktığında silinir ve telefon yedeğine girmez. Uygulama beklenmedik şekilde kapanırsa kalan kayıt bir sonraki açılışta silinir. Kayıt hiçbir yere gönderilmez ve kimseyle paylaşılmaz; konuşma tanıma da yapılmaz. İzni vermezsen uygulamanın geri kalanı aynen çalışır.
 
 ## Yedek kodu
 Ayarlar'daki yedek kodu, girdiğin adın ve ilerlemenin metin hâlidir. Kod, yalnızca sen paylaşırsan başkasına ulaşır; uygulama onu hiçbir yere göndermez.

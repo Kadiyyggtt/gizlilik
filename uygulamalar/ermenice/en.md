@@ -1,6 +1,6 @@
 # Ermenice — Privacy Policy
 
-Last updated: November 12, 2026
+Last updated: November 20, 2026
 
 **Ermenice is free and does not ask you to create an account. The app does not connect to the internet. No data is collected; your learning data is stored on your device and is not sent to the developer or to anyone else.**
 
@@ -21,9 +21,6 @@ The app does not connect to the internet. Lessons, audio and all other content c
 
 ## Notifications
 If you turn on the daily reminder, your device shows a local notification at the time you choose. It does not come from the internet and is not connected to any server. You can turn it off from the Settings screen at any time.
-
-## Microphone
-When a lesson introduces a new letter, word or sentence, a microphone button appears. If you press it, you can record your own voice and compare it with the voice in the app. Microphone permission is requested only for this button. The recording is kept temporarily on your phone only for the comparison; it is deleted when you make a new recording, move to another item or leave that screen, and it is not included in phone backups. If the app closes unexpectedly, any remaining recording is deleted the next time the app starts. The recording is not sent anywhere or shared with anyone, and no speech recognition is performed. If you do not grant the permission, the rest of the app works as usual.
 
 ## Backup code
 The backup code in Settings is a text version of the name you entered and your progress. It reaches others only if you share it yourself; the app does not send it anywhere.
