@@ -1,6 +1,7 @@
 # Gizlilik Politikaları
 
-Mobil uygulamaların gizlilik politikaları, Türkçe ve İngilizce.
+Mobil uygulamaların gizlilik politikaları: Türkçe ve İngilizce; Ermenice
+uygulamasının politikası ve kullanım koşulları ayrıca Ermenice.
 
 **https://kadiyyggtt.github.io/gizlilik/**
 
@@ -18,10 +19,8 @@ burada yalnızca politikalar var.
 
 Politikaların aslı her uygulamanın kendi deposunda. Orada değiştirdikten sonra:
 
-```bash
-bash yenile.sh          # .md dosyalarını kopyalar ve HTML sayfaları üretir
-git add -A && git commit -m "politikalar güncellendi" && git push
-```
+Yayın adımları `SAHIPLIK.md` dosyasında: kaynak kopyalanır, `python3 uret.py`
+çalışır, yalnız değişen dosyalar eklenir (`git add -A` kullanılmaz).
 
 `uret.py` küçük bir Markdown → HTML dönüştürücü; tek bir bağımlılık
 eklememek için elle yazıldı.

@@ -6,7 +6,7 @@
 
 # CümleKur — Privacy Policy
 
-**Last updated:** 20 November 2026
+**Last updated:** 5 December 2026
 
 CümleKur is an English-learning app made for Turkish speakers. This
 document states plainly what the app touches and what it does not.
@@ -87,7 +87,7 @@ separately: it may still contain the old record until your phone backs
 up again, and it may be restored if you reinstall the app. You can delete
 that backup in your phone's or your Google / Apple account's settings.
 
-The **word database** (2,834 words: 2,815 words from the NGSL list and 19 day and month names) ships inside the app and works
+The **word database** (2,833 words: 2,814 words from the NGSL list and 19 day and month names) ships inside the app and works
 entirely offline.
 
 ---
@@ -96,8 +96,9 @@ entirely offline.
 
 We do not run a server of our own. The games, lessons and all progress
 work without an internet connection, and the app does not send data over
-the network on its own. The internet may come into play only in these
-cases:
+the network on its own. The Android version does not request the internet
+permission at all. The internet may come into play only in these cases,
+through separate apps on your phone (the browser, the text-to-speech engine):
 
 - If **you tap** the privacy-policy link in Settings or a site listed on
   the Sources screen, your phone's browser opens. Visiting that site is
@@ -162,6 +163,6 @@ policy will be updated before that version is released.
 
 ## Contact
 
-Data controller: **Arzu Yiğit** (the app's developer)
+Data controller: **Abdulkadir Yiğit** (the app's developer)
 
 Questions and requests: **yyggttkadir@gmail.com**

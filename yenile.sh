@@ -13,7 +13,7 @@ for p in "cumlekur CumleKur" \
          "orbitjump OrbitJump"; do
   set -- $p
   # Güncel kopyalar 29 Eylül 2026'dan beri ~/Desktop/OYUNLAR altında; masaüstündeki
-  # eski OkKacisi/RenkSiralama klasörleri bayat kaldı ve yayındaki politikayı iki gün
+  # eski oyun klasörleri bir kez bayat kaldı ve yayındaki politikayı iki gün
   # "reklam var" diye gösterdi. Önce OYUNLAR'a bakılır.
   # Proje klasörü hiçbir yerde yoksa (silinmiş olabilir) buradaki kopya korunur;
   # asıl metin o zaman uygulamanın GitHub deposundadır.

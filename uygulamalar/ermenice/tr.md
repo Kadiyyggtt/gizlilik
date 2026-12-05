@@ -1,13 +1,13 @@
 # Ermenice — Gizlilik Politikası
 
-Son güncelleme: 20 Kasım 2026
+Son güncelleme: 5 Aralık 2026
 
 **Ermenice ücretsizdir ve hesap açtırmaz. Uygulama internete bağlanmaz. Hiçbir veri toplanmaz; öğrenme verilerin cihazında saklanır ve geliştiriciye ya da başka birine gönderilmez.**
 
 Geliştirici, uygulama aracılığıyla hiçbir kişisel veriye erişmez ve hiçbir kişisel veriyi işlemez. Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında seni bilgilendirmek için hazırlanmıştır.
 
 ## Veri sorumlusu
-Arzu Yiğit, bireysel geliştirici. E-posta: yyggttkadir@gmail.com
+Abdulkadir Yiğit, bireysel geliştirici. E-posta: yyggttkadir@gmail.com
 
 ## Cihazında saklananlar
 Adın, ilerlemen (XP, seri, biten dersler, rozetler), yanlışların ve ayarların bu cihazda saklanır; geliştiriciye ya da bir sunucuya gönderilmez. Ayarlar ekranından istediğin zaman sıfırlayabilirsin.
@@ -17,7 +17,7 @@ Telefonunun yedekleme ayarı açıksa bu bilgiler telefonun kendi yedeğine de g
 Uygulamayı silersen cihazdaki bilgiler de silinir; daha önce alınmış telefon yedeği ise telefonunun yedekleme ayarlarına göre hesabında ya da bilgisayarında bir süre daha kalabilir.
 
 ## İnternet bağlantısı
-Uygulama internete bağlanmaz. Dersler, sesler ve öteki bütün içerik uygulamanın içinde gelir ve internetsiz çalışır. Uygulamada kullanımını izleyen bir analiz aracı ya da hata raporu gönderen bir araç yoktur.
+Uygulama internete bağlanmaz. Dersler, sesler ve öteki bütün içerik uygulamanın içinde gelir ve internetsiz çalışır. Uygulamada kullanımını izleyen bir analiz aracı ya da hata raporu gönderen bir araç yoktur. Gizlilik Politikasının ve Kullanım Koşullarının Ermenice sürümüne giden bağlantıya dokunursan sayfa telefonunun tarayıcısında açılır; uygulamanın kendisi internete bağlanmaz.
 
 ## Bildirimler
 Günlük hatırlatmayı açarsan cihaz, seçtiğin saatte yerel bir bildirim gösterir. Bu bildirim internetten gelmez ve bir sunucuya bağlı değildir. Ayarlar ekranından istediğin zaman kapatabilirsin.

@@ -1,13 +1,13 @@
 # Ermenice — Privacy Policy
 
-Last updated: November 20, 2026
+Last updated: December 5, 2026
 
 **Ermenice is free and does not ask you to create an account. The app does not connect to the internet. No data is collected; your learning data is stored on your device and is not sent to the developer or to anyone else.**
 
 The developer does not access or process any personal data through the app. This text has been prepared to inform you under the Turkish Personal Data Protection Law No. 6698 (KVKK).
 
 ## Data controller
-Arzu Yiğit, individual developer. Email: yyggttkadir@gmail.com
+Abdulkadir Yiğit, individual developer. Email: yyggttkadir@gmail.com
 
 ## What is stored on your device
 Your name, your progress (XP, streak, completed lessons, badges), the items you got wrong and your settings are stored on this device and are not sent to the developer or to any server. You can reset them at any time from the Settings screen.
@@ -17,7 +17,7 @@ If your phone's backup setting is on, this information may also be included in y
 If you delete the app, the information on the device is deleted as well; a phone backup taken earlier may remain in your account or on your computer for some time, depending on your phone's backup settings.
 
 ## Internet connection
-The app does not connect to the internet. Lessons, audio and all other content come bundled inside the app and work offline. The app has no analytics tool that tracks how you use it and no tool that sends error reports.
+The app does not connect to the internet. Lessons, audio and all other content come bundled inside the app and work offline. The app has no analytics tool that tracks how you use it and no tool that sends error reports. If you tap the link to the Armenian version of the Privacy Policy and the Terms of Use, the page opens in your phone's browser; the app itself does not connect to the internet.
 
 ## Notifications
 If you turn on the daily reminder, your device shows a local notification at the time you choose. It does not come from the internet and is not connected to any server. You can turn it off from the Settings screen at any time.

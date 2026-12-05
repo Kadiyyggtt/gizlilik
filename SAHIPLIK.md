@@ -19,7 +19,7 @@ Site güncellemesi: <uygulama>, kaynak commit <kimlik>, değişen: <tr / en / es
 ## Yayın adımları (CümleKur oturumu)
 
 1. Kaynak deponun `origin/main` ile aynı olduğunu doğrula (bayat SSD kopyası bir kez eski politikayı yayına taşıdı).
-2. Kaynağı bu depoya kopyala: `uygulamalar/<slug>/tr.md`, `en.md`, varsa `es.md` ve `kosullar.md` (Ermenice'de `KULLANIM-KOSULLARI.md` → `kosullar.md`). Ermenice `yenile.sh` listesinde değildir, elle kopyalanır.
+2. Kaynağı bu depoya kopyala: `uygulamalar/<slug>/tr.md`, `en.md`, varsa `es.md` ve `kosullar.md`. Ermenice `yenile.sh` listesinde değildir, elle kopyalanır: `GIZLILIK-POLITIKASI.md` → `tr.md`, `.en.md` → `en.md`, `.hy.md` → `hy.md`, `KULLANIM-KOSULLARI.md` → `kosullar.md`, `KULLANIM-KOSULLARI.hy.md` → `kosullar-hy.md`.
 3. `python3 uret.py` ile sayfaları üret.
 4. Yalnız o uygulamanın dosyalarını ekle: `git add -- uygulamalar/<slug>/...` (gerekirse `index.html`). `git add -A` kullanılmaz.
 5. Başka uygulamaların sayfalarının değişmediğini, depo kopyasında (`git worktree`) eski ve yeni çıktıyı karşılaştırarak doğrula.

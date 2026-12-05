@@ -1,11 +1,11 @@
 # Ermenice — Kullanım Koşulları
 
-Son güncelleme: 12 Kasım 2026
+Son güncelleme: 5 Aralık 2026
 
 Bu koşullar, Ermenice uygulamasının kullanımını düzenler. Uygulamayı kullanarak bu koşulları kabul etmiş olursun.
 
 ## Uygulamayı sunan
-Ermenice uygulamasını bireysel geliştirici Arzu Yiğit sunar. İletişim: yyggttkadir@gmail.com
+Ermenice uygulamasını bireysel geliştirici Abdulkadir Yiğit sunar. İletişim: yyggttkadir@gmail.com
 
 ## Hizmet
 Ermenice, Türkçe konuşanlara Doğu Ermenicesini öğreten bir dil öğrenme uygulamasıdır. Alfabe, üniteler, alıştırmalar, okuma parçaları, dinleme alıştırmaları ve serbest dinleme bölümleri içerir. Yeni üniteler hazırlandıkça eklenir. Uygulama ücretsizdir. Hesap açtırmaz ve internete bağlanmaz; dersler cihazında çalışır.

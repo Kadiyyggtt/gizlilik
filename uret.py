@@ -2,8 +2,8 @@
 """
 GİZLİLİK POLİTİKASI SİTESİ — ÜRETİCİ.
 
-Altı uygulamanın Türkçe ve İngilizce gizlilik politikasını, mağazaların
-isteyebileceği KALICI ADRESLERE sahip sayfalara çevirir.
+Uygulamaların gizlilik politikalarını (Türkçe ve İngilizce; varsa İspanyolca
+ve Ermenice), mağazaların isteyebileceği KALICI ADRESLERE sahip sayfalara çevirir.
 
 Neden elle yazılmış küçük bir Markdown dönüştürücü: tek bağımlılık
 eklememek için. Kullanılan Markdown çok dar bir alt küme (başlık, paragraf,
@@ -16,8 +16,12 @@ yalnızca yayın yeri; `yenile.sh` onları buraya kopyalıyor.
 
 Kullanım koşulları: bir uygulamanın klasöründe `kosullar.md` varsa (şimdilik
 yalnız Ermenice) `kosullar.html` de üretilir ve Türkçe politikanın dil
-sekmelerinin yanına "Kullanım Koşulları" bağlantısı eklenir. Koşullar yalnız
-Türkçedir. Önceden Ermenice bu sayfalar ayrı bir betikle üretiliyordu; o betik
+sekmelerinin yanına "Kullanım Koşulları" bağlantısı eklenir. `kosullar-hy.md`
+varsa Ermenice koşullar `kosullar-hy.html` olarak üretilir (5 Aralık 2026).
+
+Ermenice (`hy.md`, `kosullar-hy.md`): sayfa `lang="hy"` alır ve Ermeni
+harflerini taşıyan yazı tipleri yazı ailesinin başına eklenir. Bu ek yalnız
+Ermenice sayfalara girer; öteki sayfaların baytları değişmez. Önceden Ermenice bu sayfalar ayrı bir betikle üretiliyordu; o betik
 kaldırıldı, tüm sayfalar yalnızca bu dosyadan üretilir.
 """
 
@@ -46,7 +50,7 @@ def satir_ici(metin: str) -> str:
 
 def markdown_html(kaynak: str) -> str:
     # HTML yorumları (`<!-- ... -->`) yayına girmez. Politikaların başındaki
-    # "YAYIN ADRESİ" notu bir yorumdur; 29 Eylül 2026'da BlokoBlast'ın yayındaki
+    # "YAYIN ADRESİ" notu bir yorumdur; 29 Eylül 2026'da bir uygulamanın yayındaki
     # sayfasının tepesinde bu not kaçırılmış ham metin olarak görünüyordu.
     kaynak = re.sub(r'<!--.*?-->', '', kaynak, flags=re.DOTALL)
     cikti: list[str] = []
@@ -199,22 +203,47 @@ def duz_adresleri_bagla(govde: str) -> str:
     return DUZ_ADRES.sub(r'<a href="\1">\1</a>', govde)
 
 
-def sayfa(baslik: str, vurgu: str, govde: str, dil: str = 'tr') -> str:
+# Ermeni harfleri: sistem yazı tipinde yoksa bu sırayla aranır (Android: Noto Sans
+# Armenian; Apple: Mshtakan; Windows: Sylfaen). Yalnız Ermenice sayfalara eklenir.
+HY_STIL = """
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Armenian","Arian AMU",Mshtakan,Sylfaen,Helvetica,Arial,sans-serif}
+h1,h2{overflow-wrap:break-word}
+"""
+# Ermenice sürümü olan uygulamanın sayfalarında 4-5 sekme var; dar ekranda alt satıra geçsin.
+# Metindeki uzun adresler de dar ekranda kırılsın (yoksa sayfa yana kayıyor).
+SEKME_KAYDIR = """
+.diller{flex-wrap:wrap}
+p,li,td{overflow-wrap:anywhere}
+"""
+
+
+def sayfa(baslik: str, vurgu: str, govde: str, dil: str = 'tr', cok_sekme: bool = False) -> str:
+    ek = (SEKME_KAYDIR if cok_sekme else '') + (HY_STIL if dil == 'hy' else '')
     return f"""<!doctype html>
 <html lang="{dil}"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(baslik)}</title>
-<style>{STIL.replace('VURGU', vurgu)}</style>
+<style>{STIL.replace('VURGU', vurgu)}{ek}</style>
 </head><body><div class="sar">{govde}</div></body></html>"""
 
 
 bugun = date.today().strftime('%d.%m.%Y')
 uretilen = 0
 
-DILLER = [('tr', 'Türkçe'), ('en', 'English'), ('es', 'Español')]
-GERI = {'tr': 'Tüm uygulamalar', 'en': 'All apps', 'es': 'Todas las apps'}
-BASLIK = {'tr': 'Gizlilik Politikası', 'en': 'Privacy Policy', 'es': 'Política de Privacidad'}
+DILLER = [('tr', 'Türkçe'), ('en', 'English'), ('es', 'Español'), ('hy', 'Հայերեն')]
+GERI = {'tr': 'Tüm uygulamalar', 'en': 'All apps', 'es': 'Todas las apps', 'hy': 'Բոլոր հավելվածները'}
+BASLIK = {'tr': 'Gizlilik Politikası', 'en': 'Privacy Policy', 'es': 'Política de Privacidad',
+          'hy': 'Գաղտնիության քաղաքականություն'}
+# Ermenice koşullar sekmesinin adı (Ermenice kaynakla aynı: KULLANIM-KOSULLARI.hy.md başlığı).
+KOSULLAR_HY = 'Օգտագործման պայմաններ'
+
+
+def dil_baglantisi(d: str, e: str, href: str, etkin: bool) -> str:
+    """Dil sekmesi; Ermenice etiket `lang="hy"` alır (ekran okuyucu ve yazı tipi seçimi için)."""
+    sinif = ' class="etkin"' if etkin else ''
+    dil = ' lang="hy"' if d == 'hy' else ''
+    return f'<a{sinif}{dil} href="{href}">{e}</a>'
 
 
 def degisim_tarihi(md: pathlib.Path) -> str:
@@ -251,18 +280,20 @@ def ust_bilgi(u: dict, geri: str, baglantilar: str) -> str:
 for u in UYGULAMALAR:
     klasor = KOK / 'uygulamalar' / u['slug']
     kosullar = klasor / 'kosullar.md'
-    # tr ve en zorunlu; es yalnız dosyası varsa.
+    kosullar_hy = klasor / 'kosullar-hy.md'
+    cok = (klasor / 'hy.md').exists()
+    # tr ve en zorunlu; es ve hy yalnız dosyası varsa.
     mevcut = [(d, e) for d, e in DILLER if d in ('tr', 'en') or (klasor / f'{d}.md').exists()]
     for dil, etiket in mevcut:
         kaynak = (klasor / f'{dil}.md').read_text()
         icerik = markdown_html(kaynak)
         if kosullar.exists():
             icerik = duz_adresleri_bagla(icerik)
-        baglantilar = '\n    '.join(
-            ('<a class="etkin" href="%s.html">%s</a>' if d == dil else '<a href="%s.html">%s</a>') % (d, e)
-            for d, e in mevcut)
+        baglantilar = '\n    '.join(dil_baglantisi(d, e, f'{d}.html', d == dil) for d, e in mevcut)
         if kosullar.exists() and dil == 'tr':
             baglantilar += '\n    <a href="kosullar.html">Kullanım Koşulları</a>'
+        if kosullar_hy.exists() and dil == 'hy':
+            baglantilar += f'\n    <a lang="hy" href="kosullar-hy.html">{KOSULLAR_HY}</a>'
         govde = f"""
 <header>
   <a class="geri" href="../../index.html">← {GERI[dil]}</a>
@@ -274,31 +305,53 @@ for u in UYGULAMALAR:
 {icerik}
 <footer>{html.escape(u.get('sahip', 'Kadir Yiğit'))} · yyggttkadir@gmail.com · {degisim_tarihi(klasor / f'{dil}.md')}</footer>"""
         hedef = klasor / f'{dil}.html'
-        hedef.write_text(sayfa(f"{u['ad']} {BASLIK[dil]}", u['vurgu'], govde, dil))
+        hedef.write_text(sayfa(f"{u['ad']} {BASLIK[dil]}", u['vurgu'], govde, dil, cok))
         uretilen += 1
 
-    # Kullanım koşulları (yalnız Türkçe): sekmeler politika ↔ koşullar.
+    # Kullanım koşulları: sekmeler politika ↔ koşullar; Ermenice sürüm varsa iki dil arasında geçiş.
     if kosullar.exists():
         sekmeler = '<a href="tr.html">Gizlilik Politikası</a>\n    <a class="etkin" href="kosullar.html">Kullanım Koşulları</a>'
+        if kosullar_hy.exists():
+            sekmeler += '\n    ' + dil_baglantisi('hy', 'Հայերեն', 'kosullar-hy.html', False)
         govde = (ust_bilgi(u, GERI['tr'], sekmeler) + '\n' + duz_adresleri_bagla(markdown_html(kosullar.read_text()))
                  + f"\n<footer>{html.escape(u.get('sahip', 'Kadir Yiğit'))} · yyggttkadir@gmail.com · {degisim_tarihi(kosullar)}</footer>")
-        (klasor / 'kosullar.html').write_text(sayfa(f"{u['ad']} Kullanım Koşulları", u['vurgu'], govde, 'tr'))
+        (klasor / 'kosullar.html').write_text(sayfa(f"{u['ad']} Kullanım Koşulları", u['vurgu'], govde, 'tr', cok))
+        uretilen += 1
+    if kosullar_hy.exists():
+        sekmeler = (dil_baglantisi('hy', BASLIK['hy'], 'hy.html', False)
+                    + '\n    ' + dil_baglantisi('hy', KOSULLAR_HY, 'kosullar-hy.html', True)
+                    + '\n    <a href="kosullar.html">Türkçe</a>')
+        govde = (ust_bilgi(u, GERI['hy'], sekmeler) + '\n' + duz_adresleri_bagla(markdown_html(kosullar_hy.read_text()))
+                 + f"\n<footer>{html.escape(u.get('sahip', 'Kadir Yiğit'))} · yyggttkadir@gmail.com · {degisim_tarihi(kosullar_hy)}</footer>")
+        (klasor / 'kosullar-hy.html').write_text(sayfa(f"{u['ad']} {KOSULLAR_HY}", u['vurgu'], govde, 'hy', cok))
         uretilen += 1
 
 # Kapak
-kartlar = ''.join(f"""
-<a class="uyg" href="uygulamalar/{u['slug']}/tr.html">
+def kart(u: dict) -> str:
+    yol = f"uygulamalar/{u['slug']}"
+    ust = f"""
   <div class="ust"><span class="em">{u['emoji']}</span><span class="ad">{html.escape(u['ad'])}</span></div>
-  <div class="cm">{html.escape(u['cumle'])}</div>
+  <div class="cm">{html.escape(u['cumle'])}</div>"""
+    if not (KOK / yol / 'hy.md').exists():
+        return f"""
+<a class="uyg" href="{yol}/tr.html">{ust}
   <div class="bg">Gizlilik Politikası · Privacy Policy →</div>
-</a>""" for u in UYGULAMALAR)
+</a>"""
+    # Ermenice sürümü olan kart: iç içe bağlantı olamayacağı için kart bir kutu, her dil ayrı bağlantı.
+    return f"""
+<div class="uyg">{ust}
+  <div class="bg"><a href="{yol}/tr.html">Gizlilik Politikası</a> · <a href="{yol}/en.html">Privacy Policy</a> · <a lang="hy" href="{yol}/hy.html">{BASLIK['hy']}</a> →</div>
+</div>"""
+
+
+kartlar = ''.join(kart(u) for u in UYGULAMALAR)
 
 kapak = f"""
 <header>
   <h1>Gizlilik Politikaları</h1>
   <p style="color:var(--soluk);margin-top:-.2em">
     Her uygulamanın ne topladığı (çoğu için: hiçbir şey) kendi sayfasında yazıyor.
-    Her politikanın Türkçe ve İngilizce sürümü var.
+    Her politikanın Türkçe ve İngilizce sürümü var; Ermenice uygulamasının politikası ve kullanım koşulları Ermenice de okunabilir.
   </p>
 </header>
 <div class="liste">{kartlar}</div>

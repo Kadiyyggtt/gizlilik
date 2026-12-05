@@ -6,7 +6,7 @@
 
 # CümleKur — Gizlilik Politikası
 
-**Son güncelleme:** 20 Kasım 2026
+**Son güncelleme:** 5 Aralık 2026
 
 CümleKur, Türkçe konuşanlar için yapılmış bir İngilizce öğrenme
 uygulamasıdır. Bu metin, uygulamanın hangi bilgilere dokunduğunu ve
@@ -84,7 +84,7 @@ telefonun yeniden yedekleyene kadar eski kaydı içerebilir ve uygulamayı
 yeniden kurduğunda geri yüklenebilir. Bu yedeği telefonunun ya da Google
 / Apple hesabının ayarlarından silebilirsin.
 
-**Kelime veritabanı** (2.834 kelime: NGSL listesinden 2.815 kelime ve 19 gün/ay adı) uygulamanın içinde gelir ve
+**Kelime veritabanı** (2.833 kelime: NGSL listesinden 2.814 kelime ve 19 gün/ay adı) uygulamanın içinde gelir ve
 tamamen çevrim dışı çalışır.
 
 ---
@@ -92,8 +92,9 @@ tamamen çevrim dışı çalışır.
 ## İnternet bağlantısı
 
 Bizim bir sunucumuz yoktur. Oyunların, derslerin ve ilerlemenin tamamı
-internetsiz çalışır; uygulama kendi başına ağa veri göndermez. İnternet
-yalnız şu durumlarda devreye girebilir:
+internetsiz çalışır; uygulama kendi başına ağa veri göndermez. Android
+sürümü internet iznini hiç istemez. İnternet yalnız şu durumlarda, telefonundaki
+ayrı uygulamalar (tarayıcı, seslendirme motoru) üzerinden devreye girebilir:
 
 - Ayarlar’daki gizlilik politikası bağlantısına ya da Kaynaklar
   ekranındaki sitelere **sen dokunursan** telefonunun tarayıcısı açılır.
@@ -156,6 +157,6 @@ yeni sürümden önce politika güncellenir.
 
 ## İletişim
 
-Veri sorumlusu: **Arzu Yiğit** (uygulamanın geliştiricisi)
+Veri sorumlusu: **Abdulkadir Yiğit** (uygulamanın geliştiricisi)
 
 Soruların ve başvuruların için: **yyggttkadir@gmail.com**
