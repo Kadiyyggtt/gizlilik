@@ -7,13 +7,10 @@
 #     && git -C ~/Desktop/gizlilik push
 set -eu
 cd "$(dirname "$0")"
-for p in "namazvakti NamazVakti" "cumlekur CumleKur" \
-         "blokoblast BlokoBlast" \
-         "okkacisi OkKacisi" "renksiralama RenkSiralama" "legionrun LegionRun" \
+for p in "cumlekur CumleKur" \
          "minimalistsniper MinimalistSniper" \
          "jellymerge JellyMerge" "cozyshelf CozyShelf" "hexastack HexaStack" \
-         "orbitjump OrbitJump" "tinyisles TinyIsles" \
-         "hisseradar HisseRadar"; do
+         "orbitjump OrbitJump"; do
   set -- $p
   # Güncel kopyalar 29 Eylül 2026'dan beri ~/Desktop/OYUNLAR altında; masaüstündeki
   # eski OkKacisi/RenkSiralama klasörleri bayat kaldı ve yayındaki politikayı iki gün

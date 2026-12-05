@@ -1,14 +1,5 @@
 [
  {
-  "slug": "namazvakti",
-  "klasor": "NamazVakti",
-  "ad": "Namaz Vakti",
-  "emoji": "🕌",
-  "cumle": "Açtığın anda vakti gösterir. Reklam yok, internet yok, iz yok.",
-  "renk": "#0E1428",
-  "vurgu": "#E0B871"
- },
- {
   "slug": "cumlekur",
   "klasor": "CumleKur",
   "ad": "CümleKur",
@@ -17,42 +8,6 @@
   "renk": "#5B3E99",
   "vurgu": "#5B3E99",
   "sahip": "Arzu Yiğit"
- },
- {
-  "slug": "blokoblast",
-  "klasor": "BlokoBlast",
-  "ad": "BlokoBlast",
-  "emoji": "🧩",
-  "cumle": "Reklamsız block puzzle. Adil torba, gerçek güçler.",
-  "renk": "#8A5A00",
-  "vurgu": "#C77F00"
- },
- {
-  "slug": "okkacisi",
-  "klasor": "OkKacisi",
-  "ad": "Ok Kaçışı",
-  "emoji": "➡️",
-  "cumle": "Doğru sırayı bul, tüm okları kaçır. Hesap yok, internet gerekmez.",
-  "renk": "#1D2333",
-  "vurgu": "#FF6B47"
- },
- {
-  "slug": "renksiralama",
-  "klasor": "RenkSiralama",
-  "ad": "Renk Sıralama",
-  "emoji": "🧪",
-  "cumle": "Topları renklerine ayır, tüpleri tamamla. Can yok, süre yok.",
-  "renk": "#141B3A",
-  "vurgu": "#FFB347"
- },
- {
-  "slug": "legionrun",
-  "klasor": "LegionRun",
-  "ad": "Legion Run",
-  "emoji": "🛡️",
-  "cumle": "Ordunu büyüt, kapıları seç, boss'u yık. Reklam yok, internet yok.",
-  "renk": "#1E2A5A",
-  "vurgu": "#E0A800"
  },
  {
   "slug": "minimalistsniper",
@@ -100,24 +55,6 @@
   "vurgu": "#7C6CF2"
  },
  {
-  "slug": "tinyisles",
-  "klasor": "TinyIsles",
-  "ad": "Tiny Isles",
-  "emoji": "🏝️",
-  "cumle": "Topla, kur, adanı büyüt. Reklam yok, internet yok.",
-  "renk": "#1F4A5A",
-  "vurgu": "#2FA57A"
- },
- {
-  "slug": "hisseradar",
-  "klasor": "HisseRadar",
-  "ad": "HisseRadar",
-  "emoji": "📈",
-  "cumle": "Formasyonu öğren, bugün hangi hissede oluştuğunu gör. Hesap yok; ad, e-posta, konum istenmez.",
-  "renk": "#0F1B2D",
-  "vurgu": "#1FA67A"
- },
- {
   "slug": "ermenice",
   "klasor": "ermenice",
   "ad": "Ermenice",
@@ -126,14 +63,5 @@
   "renk": "#C8223D",
   "vurgu": "#C8223D",
   "sahip": "Arzu Yiğit"
- },
- {
-  "slug": "saha11",
-  "klasor": "Saha11",
-  "ad": "Saha11",
-  "emoji": "⚽",
-  "cumle": "Halı sahaya acil oyuncu bul. Telefon numaran ve tam konumun kimseye gösterilmez.",
-  "renk": "#0B0F17",
-  "vurgu": "#00A854"
  }
 ]

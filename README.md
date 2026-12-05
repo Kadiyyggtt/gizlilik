@@ -6,12 +6,7 @@ Mobil uygulamaların gizlilik politikaları, Türkçe ve İngilizce.
 
 | Uygulama | Türkçe | English |
 |---|---|---|
-| 🕌 Namaz Vakti | [tr](uygulamalar/namazvakti/tr.md) | [en](uygulamalar/namazvakti/en.md) |
 | 📚 CümleKur | [tr](uygulamalar/cumlekur/tr.md) | [en](uygulamalar/cumlekur/en.md) |
-| 🧩 BlokoBlast | [tr](uygulamalar/blokoblast/tr.md) | [en](uygulamalar/blokoblast/en.md) |
-| ➡️ Ok Kaçışı | [tr](uygulamalar/okkacisi/tr.md) | [en](uygulamalar/okkacisi/en.md) |
-| 🧪 Renk Sıralama | [tr](uygulamalar/renksiralama/tr.md) | [en](uygulamalar/renksiralama/en.md) |
-| 🛡️ Legion Run | [tr](uygulamalar/legionrun/tr.md) | [en](uygulamalar/legionrun/en.md) |
 
 ## Bu depo neden açık
 
